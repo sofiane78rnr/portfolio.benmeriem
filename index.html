@@ -564,7 +564,7 @@
 
       <div class="about-grid reveal">
         <div class="about-text">
-          <p>Je m'appelle <strong>Sofiane BENMERIEM</strong>, étudiant en BTS SIO option SISR. Passionné par l'informatique, l'administration système, les réseaux et la cybersécurité, je développe progressivement mes compétences pour devenir technicien informatique spécialisé dans la gestion des infrastructures.</p>
+          <p>Je m'appelle <strong>Sofiane BENMERIEM</strong>, étudiant en deuxième année de BTS SIO option SISR. Passionné par l'informatique, l'administration système, les réseaux et la cybersécurité, je développe progressivement mes compétences pour devenir technicien informatique spécialisé dans la gestion des infrastructures.</p>
           <p>À travers ce portfolio, je présente mon parcours, mes projets techniques, mes stages ainsi que ma veille technologique. Ce site est un support essentiel pour mes évaluations E5 et E6.</p>
           <div class="about-cv-wrap">
             <a href="content/cv.pdf" download class="btn btn-primary"><i class="ri-download-2-line"></i>Mon CV</a>
@@ -579,7 +579,7 @@
               <p class="stat-label">Projets réalisés</p>
             </div>
             <div class="stat-card">
-              <span class="stat-number">1<small style="font-size:1rem">ère</small></span>
+              <span class="stat-number">2<small style="font-size:1rem">e</small></span>
               <p class="stat-label">Année BTS SIO SISR</p>
             </div>
           </div>
@@ -588,43 +588,18 @@
         <div>
           <!-- COMPÉTENCES -->
           <div class="section-label" style="margin-bottom:16px">Compétences</div>
-          <div class="skills-tabs" id="skillsTabs">
-            <button class="skills-tab-btn active" data-tab="dev">Développement</button>
-            <button class="skills-tab-btn" data-tab="sys">Système</button>
-            <button class="skills-tab-btn" data-tab="net">Réseaux</button>
-            <button class="skills-tab-btn" data-tab="db">Bases de données</button>
-            <button class="skills-tab-btn" data-tab="tools">Outils</button>
-          </div>
-
-          <div id="tab-dev" class="skills-panel active">
-            <div class="skill-chip"><i class="ri-terminal-box-line"></i>Python</div>
-            <div class="skill-chip"><i class="ri-html5-line"></i>HTML & CSS</div>
-            <div class="skill-chip"><i class="ri-terminal-line"></i>Bash</div>
-            <div class="skill-chip"><i class="ri-code-s-slash-line"></i>C#</div>
-            <div class="skill-chip"><i class="ri-code-line"></i>C</div>
-          </div>
-          <div id="tab-sys" class="skills-panel">
-            <div class="skill-chip"><i class="ri-windows-line"></i>Windows 11</div>
-            <div class="skill-chip"><i class="ri-windows-line"></i>Windows 10</div>
-            <div class="skill-chip"><i class="ri-ubuntu-line"></i>Linux</div>
-            <div class="skill-chip"><i class="ri-server-line"></i>Windows Server</div>
-            <div class="skill-chip"><i class="ri-cloud-line"></i>Virtualisation (VMware)</div>
-          </div>
-          <div id="tab-net" class="skills-panel">
-            <div class="skill-chip"><i class="ri-router-line"></i>Réseaux</div>
-            <div class="skill-chip"><i class="ri-shield-keyhole-line"></i>Cybersécurité</div>
-            <div class="skill-chip"><i class="ri-git-branch-line"></i>Cisco Packet Tracer</div>
-          </div>
-          <div id="tab-db" class="skills-panel">
-            <div class="skill-chip"><i class="ri-database-2-line"></i>SQL</div>
-          </div>
-          <div id="tab-tools" class="skills-panel">
-            <div class="skill-chip"><i class="ri-code-box-line"></i>Visual Studio Code</div>
-            <div class="skill-chip"><i class="ri-apps-line"></i>EduPython</div>
-            <div class="skill-chip"><i class="ri-github-line"></i>GitHub</div>
-            <div class="skill-chip"><i class="ri-bar-chart-grouped-line"></i>GANTT PROJECT</div>
-          </div>
-
+          <div class="skills-tabs" id="skillsTabs"><button type="button" class="skills-tab-btn active" data-tab="sys" aria-controls="tab-sys">Systèmes</button>
+<button type="button" class="skills-tab-btn" data-tab="net" aria-controls="tab-net">Réseaux</button>
+<button type="button" class="skills-tab-btn" data-tab="services" aria-controls="tab-services">Services et stockage</button>
+<button type="button" class="skills-tab-btn" data-tab="ops" aria-controls="tab-ops">Supervision et automatisation</button>
+<button type="button" class="skills-tab-btn" data-tab="stage" aria-controls="tab-stage">Support en stage</button>
+<button type="button" class="skills-tab-btn" data-tab="dev" aria-controls="tab-dev">Développement et outils</button></div>
+<div id="tab-sys" class="skills-panel active"><p style="grid-column:1/-1;line-height:1.6">En TP, j’ai déployé un domaine Windows pour GSB et rejoint ce domaine depuis un poste Windows 11.</p><div class="skill-chip"><i class="ri-server-line" aria-hidden="true"></i>Active Directory et GPO</div><div class="skill-chip"><i class="ri-server-line" aria-hidden="true"></i>Partages SMB et droits NTFS</div><div class="skill-chip"><i class="ri-server-line" aria-hidden="true"></i>Debian et Windows Server</div><div class="skill-chip"><i class="ri-server-line" aria-hidden="true"></i>Virtualisation VMware et Proxmox</div></div>
+<div id="tab-net" class="skills-panel"><p style="grid-column:1/-1;line-height:1.6">Avec Packet Tracer, j’ai identifié le port bloqué par Spanning Tree. Sous Debian, j’ai vérifié qu’un client situé sur un autre réseau obtenait un bail DHCP grâce au relais.</p><div class="skill-chip"><i class="ri-router-line" aria-hidden="true"></i>Adressage IPv4 et VLAN</div><div class="skill-chip"><i class="ri-router-line" aria-hidden="true"></i>DNS et relais DHCP</div><div class="skill-chip"><i class="ri-router-line" aria-hidden="true"></i>Spanning Tree</div><div class="skill-chip"><i class="ri-router-line" aria-hidden="true"></i>Filtrage et NAT avec pfSense</div><div class="skill-chip"><i class="ri-router-line" aria-hidden="true"></i>Analyse de trafic avec Wireshark</div></div>
+<div id="tab-services" class="skills-panel"><p style="grid-column:1/-1;line-height:1.6">J’ai publié Nextcloud en HTTPS avec Traefik. Sur TrueNAS, j’ai créé un pool RAIDZ1 et vérifié l’accès au partage depuis Windows.</p><div class="skill-chip"><i class="ri-database-2-line" aria-hidden="true"></i>Apache, PHP et MariaDB</div><div class="skill-chip"><i class="ri-database-2-line" aria-hidden="true"></i>SQL</div><div class="skill-chip"><i class="ri-database-2-line" aria-hidden="true"></i>Nextcloud et Traefik</div><div class="skill-chip"><i class="ri-database-2-line" aria-hidden="true"></i>TrueNAS et SMB</div><div class="skill-chip"><i class="ri-database-2-line" aria-hidden="true"></i>RAID 1 et LVM</div></div>
+<div id="tab-ops" class="skills-panel"><p style="grid-column:1/-1;line-height:1.6">J’ai supervisé des équipements avec Zabbix et vérifié la réception d’une alerte par courriel. Avec Ansible, j’ai préparé le déploiement de Notepad++ et testé la connexion à un poste Windows.</p><div class="skill-chip"><i class="ri-terminal-line" aria-hidden="true"></i>Zabbix et SNMP</div><div class="skill-chip"><i class="ri-terminal-line" aria-hidden="true"></i>Ansible et WinRM</div><div class="skill-chip"><i class="ri-terminal-line" aria-hidden="true"></i>Authentification Kerberos</div><div class="skill-chip"><i class="ri-terminal-line" aria-hidden="true"></i>Gestion de comptes AD avec PowerShell</div></div>
+<div id="tab-stage" class="skills-panel"><p style="grid-column:1/-1;line-height:1.6">Chez Econocom sur le site EDF de Nanterre, j’ai participé au diagnostic de portables en panne. Je tentais une réparation, consignais le résultat sur une étiquette et envoyais le poste en garantie si nécessaire.</p><div class="skill-chip"><i class="ri-customer-service-2-line" aria-hidden="true"></i>Diagnostic de postes</div><div class="skill-chip"><i class="ri-customer-service-2-line" aria-hidden="true"></i>Réparation et suivi de garantie</div><div class="skill-chip"><i class="ri-customer-service-2-line" aria-hidden="true"></i>Suivi des demandes dans ITZMI</div><div class="skill-chip"><i class="ri-customer-service-2-line" aria-hidden="true"></i>Préparation des postes au PIT · PXE</div></div>
+<div id="tab-dev" class="skills-panel"><div class="skill-chip"><i class="ri-code-line" aria-hidden="true"></i>Python et Bash</div><div class="skill-chip"><i class="ri-code-line" aria-hidden="true"></i>HTML et CSS</div><div class="skill-chip"><i class="ri-code-line" aria-hidden="true"></i>C et C#</div><div class="skill-chip"><i class="ri-code-line" aria-hidden="true"></i>Visual Studio Code et EduPython</div><div class="skill-chip"><i class="ri-code-line" aria-hidden="true"></i>GitHub et GanttProject</div></div>
           <!-- PARCOURS SCOLAIRE -->
           <div class="section-label" style="margin-top:40px;margin-bottom:20px">Mon parcours scolaire</div>
           <div class="timeline">
